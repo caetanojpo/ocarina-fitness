@@ -1,10 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Workarea\\joao-caetano\\OcarinaFitnessApi\\",
+  "WorkspaceRootPath": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B9783476-D683-467D-9AFB-3AC427FB62B6}|OcarinaFitnessApi.csproj|c:\\workarea\\joao-caetano\\ocarinafitnessapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{B9783476-D683-467D-9AFB-3AC427FB62B6}|OcarinaFitnessApi.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,23 +26,58 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\appsettings.json",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\appsettings.json",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\appsettings.json",
+              "RelativeToolTip": "OcarinaFitnessApi\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-03-28T23:08:01.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "OcarinaFitnessApi\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-03-28T23:07:45.597Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Workarea\\joao-caetano\\OcarinaFitnessApi\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
-              "ToolTip": "C:\\Workarea\\joao-caetano\\OcarinaFitnessApi\\Properties\\launchSettings.json",
-              "RelativeToolTip": "Properties\\launchSettings.json",
-              "ViewState": "AQIAAAwAAAAAAAAAAAAAABUAAAADAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2024-03-28T20:52:14.615Z",
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Program.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Program.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Program.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-28T23:06:17.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Startup.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Startup.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Startup.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Startup.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAwwBsAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-28T23:07:14.842Z",
               "EditorCaption": ""
             }
           ]
