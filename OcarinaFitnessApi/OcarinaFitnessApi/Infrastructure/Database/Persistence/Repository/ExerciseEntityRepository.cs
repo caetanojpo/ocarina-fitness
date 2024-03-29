@@ -1,28 +1,56 @@
-﻿using OcarinaFitnessApi.Domain.Model;
+﻿using AutoMapper;
+using Microsoft.EntityFrameworkCore;
+using OcarinaFitnessApi.Domain.Model;
 using OcarinaFitnessApi.Domain.Repository;
+using OcarinaFitnessApi.Infrastructure.Database.Entity;
+using OcarinaFitnessApi.Infrastructure.Database.Persistence.Context;
 
 namespace OcarinaFitnessApi.Infrastructure.Database.Persistence.Repository
 {
     public class ExerciseEntityRepository : ExerciseRepository
     {
-        public Task<IEnumerable<Exercise>> FindAllExercises()
+
+        private readonly PgContext _context;
+        private readonly IMapper _mapper;
+
+        public ExerciseEntityRepository(PgContext pgContext, IMapper mapper)
         {
-            throw new NotImplementedException();
+            _context = pgContext;
+            _mapper = mapper;
         }
 
-        public Task<Exercise?> FindExerciseById(Guid id)
+        public async Task<IEnumerable<Exercise>> FindAllExercises()
         {
-            throw new NotImplementedException();
+            List<ExerciseEntity> exerciseEntities = await _context.ExerciseEntities.ToListAsync();
+            return _mapper.Map<List<Exercise>>(exerciseEntities);
         }
 
-        public Task<Exercise> SaveExercise(Exercise exercise)
+        public async Task<IEnumerable<Exercise>> FindExerciseByHealthRoutineId(Guid healthRoutineId)
         {
-            throw new NotImplementedException();
+            List<ExerciseEntity> exerciseEntities = await _context.ExerciseEntities
+                .Where(exercise => exercise.HealthRoutineId == healthRoutineId)
+                .ToListAsync();
+
+            return _mapper.Map<List<Exercise>>(exerciseEntities);
         }
 
-        public Task UpdateExercise()
+        public async Task<Exercise?> FindExerciseById(Guid id)
         {
-            throw new NotImplementedException();
+            ExerciseEntity? exerciseEntity = await _context.ExerciseEntities.FirstOrDefaultAsync(exercise => exercise.Id == id);
+            return _mapper.Map<Exercise>(exerciseEntity);
+        }
+
+        public async Task<Exercise> SaveExercise(Exercise exercise)
+        {
+            ExerciseEntity exerciseEntity = _mapper.Map<ExerciseEntity>(exercise);
+            await _context.ExerciseEntities.AddAsync(exerciseEntity);
+            await _context.SaveChangesAsync();
+            return _mapper.Map<Exercise>(exerciseEntity);
+        }
+
+        public async Task UpdateExercise()
+        {
+            await _context.SaveChangesAsync();
         }
     }
 }

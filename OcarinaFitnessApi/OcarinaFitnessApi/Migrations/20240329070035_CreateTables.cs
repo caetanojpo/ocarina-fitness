@@ -6,13 +6,13 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace OcarinaFitnessApi.Migrations
 {
     /// <inheritdoc />
-    public partial class CreateTablesUserExerciseHealthRoutine : Migration
+    public partial class CreateTables : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.CreateTable(
-                name: "UserEntities",
+                name: "users",
                 columns: table => new
                 {
                     id = table.Column<Guid>(type: "uuid", nullable: false),
@@ -24,11 +24,11 @@ namespace OcarinaFitnessApi.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_UserEntities", x => x.id);
+                    table.PrimaryKey("PK_users", x => x.id);
                 });
 
             migrationBuilder.CreateTable(
-                name: "HealthRoutineEntities",
+                name: "health_routines",
                 columns: table => new
                 {
                     id = table.Column<Guid>(type: "uuid", nullable: false),
@@ -40,60 +40,59 @@ namespace OcarinaFitnessApi.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_HealthRoutineEntities", x => x.id);
+                    table.PrimaryKey("PK_health_routines", x => x.id);
                     table.ForeignKey(
-                        name: "FK_HealthRoutineEntities_UserEntities_user_id",
+                        name: "FK_health_routines_users_user_id",
                         column: x => x.user_id,
-                        principalTable: "UserEntities",
+                        principalTable: "users",
                         principalColumn: "id",
                         onDelete: ReferentialAction.Cascade);
                 });
 
             migrationBuilder.CreateTable(
-                name: "ExerciseEntities",
+                name: "exercises",
                 columns: table => new
                 {
                     id = table.Column<Guid>(type: "uuid", nullable: false),
                     name = table.Column<string>(type: "text", nullable: false),
                     calories = table.Column<double>(type: "double precision", nullable: false),
-                    health_routine_id = table.Column<Guid>(type: "uuid", nullable: false),
+                    health_rotine_id = table.Column<Guid>(type: "uuid", nullable: false),
                     created_at = table.Column<DateTime>(type: "timestamp with time zone", nullable: false),
                     updated_at = table.Column<DateTime>(type: "timestamp with time zone", nullable: false)
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_ExerciseEntities", x => x.id);
+                    table.PrimaryKey("PK_exercises", x => x.id);
                     table.ForeignKey(
-                        name: "FK_ExerciseEntities_HealthRoutineEntities_health_routine_id",
-                        column: x => x.health_routine_id,
-                        principalTable: "HealthRoutineEntities",
+                        name: "FK_exercises_health_routines_health_rotine_id",
+                        column: x => x.health_rotine_id,
+                        principalTable: "health_routines",
                         principalColumn: "id",
                         onDelete: ReferentialAction.Cascade);
                 });
 
             migrationBuilder.CreateIndex(
-                name: "IX_ExerciseEntities_health_routine_id",
-                table: "ExerciseEntities",
-                column: "health_routine_id");
+                name: "IX_exercises_health_rotine_id",
+                table: "exercises",
+                column: "health_rotine_id");
 
             migrationBuilder.CreateIndex(
-                name: "IX_HealthRoutineEntities_user_id",
-                table: "HealthRoutineEntities",
-                column: "user_id",
-                unique: true);
+                name: "IX_health_routines_user_id",
+                table: "health_routines",
+                column: "user_id");
         }
 
         /// <inheritdoc />
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropTable(
-                name: "ExerciseEntities");
+                name: "exercises");
 
             migrationBuilder.DropTable(
-                name: "HealthRoutineEntities");
+                name: "health_routines");
 
             migrationBuilder.DropTable(
-                name: "UserEntities");
+                name: "users");
         }
     }
 }

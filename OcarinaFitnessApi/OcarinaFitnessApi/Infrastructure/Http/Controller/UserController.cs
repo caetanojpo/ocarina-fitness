@@ -1,8 +1,8 @@
 ﻿using AutoMapper;
 using Microsoft.AspNetCore.Mvc;
 using OcarinaFitnessApi.Domain.Model;
-using OcarinaFitnessApi.Infrastructure.Http.Dto.Request.User;
-using OcarinaFitnessApi.Infrastructure.Http.Dto.Response.User;
+using OcarinaFitnessApi.Infrastructure.Http.Dto.Request;
+using OcarinaFitnessApi.Infrastructure.Http.Dto.Response;
 using OcarinaFitnessApi.UseCase.User;
 
 namespace OcarinaFitnessApi.Infrastructure.Http.Controller

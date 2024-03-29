@@ -17,16 +17,18 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Persistence.Context
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
-            modelBuilder.Entity<HealthRoutineEntity>()
-                .HasOne(u => u.UserEntity)
-                .WithOne(hr => hr.HealthRoutine)
-                .HasForeignKey<HealthRoutineEntity>(u => u.UserId)
-                .OnDelete(DeleteBehavior.Cascade);
 
-            modelBuilder.Entity<ExerciseEntity>()
-                .HasOne(exercise => exercise.HealthRoutineEntity)
-                .WithMany(healthRoutine => healthRoutine.ExercisesEntities)
-                .HasForeignKey(exercise => exercise.HealthRoutineId);
+            modelBuilder.Entity<UserEntity>()
+                       .HasMany(u => u.HealthData) // One-to-many relationship
+                       .WithOne(h => h.User)
+                       .HasForeignKey(h => h.UserId);
+
+            modelBuilder.Entity<HealthRoutineEntity>()
+                .HasMany(h => h.Exercises) // One-to-many relationship
+                .WithOne(e => e.HealthRoutine)
+                .HasForeignKey(e => e.HealthRoutineId);
+
+
 
         }
     }

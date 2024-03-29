@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace OcarinaFitnessApi.Infrastructure.Http.Dto.Request.User
+namespace OcarinaFitnessApi.Infrastructure.Http.Dto.Request
 {
     public class UserCreateRequest
     {

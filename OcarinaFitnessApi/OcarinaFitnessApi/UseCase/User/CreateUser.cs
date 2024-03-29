@@ -23,8 +23,7 @@ namespace OcarinaFitnessApi.UseCase.User
                 throw new BadRequestException($"An User with the informed e-mail is already registered: " + user.Email);
             }
 
-            user.CreatedAt = DateTime.Now.ToUniversalTime();
-            user.UpdatedAt = DateTime.Now.ToUniversalTime();
+
 
             return await _repository.SaveUser(user);
         }

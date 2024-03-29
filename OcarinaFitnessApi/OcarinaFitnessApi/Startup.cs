@@ -2,6 +2,8 @@
 using OcarinaFitnessApi.Domain.Repository;
 using OcarinaFitnessApi.Infrastructure.Database.Persistence.Context;
 using OcarinaFitnessApi.Infrastructure.Database.Persistence.Repository;
+using OcarinaFitnessApi.UseCase.Exercise;
+using OcarinaFitnessApi.UseCase.HealthRoutine;
 using OcarinaFitnessApi.UseCase.User;
 
 namespace OcarinaFitnessApi
@@ -24,8 +26,16 @@ namespace OcarinaFitnessApi
             services.AddSwaggerGen();
 
             services.AddScoped<UserRepository, UserEntityRepository>();
+            services.AddScoped<ExerciseRepository, ExerciseEntityRepository>();
+            services.AddScoped<HealthRoutineRepository, HealthRoutineEntityRepository>();
             services.AddTransient<CreateUser>();
             services.AddTransient<FindUser>();
+            services.AddTransient<CreateExercise>();
+            services.AddTransient<FindExercise>();
+            services.AddTransient<CreateHealthRoutine>();
+            services.AddTransient<FindHealthRoutine>();
+            services.AddTransient<UpdateHealthRoutine>();
+
 
         }
 

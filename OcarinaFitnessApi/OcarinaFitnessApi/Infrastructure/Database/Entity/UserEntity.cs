@@ -3,6 +3,7 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace OcarinaFitnessApi.Infrastructure.Database.Entity
 {
+    [Table("users")]
     public class UserEntity
     {
         [Key]
@@ -18,17 +19,22 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Entity
         [Column("email")]
         public string Email { get; set; }
 
+        public ICollection<HealthRoutineEntity> HealthData { get; set; }
+
         [Required]
         [Column("password")]
         public string Password { get; set; }
-
-        public virtual HealthRoutineEntity HealthRoutine { get; set; }
 
         [Column("created_at")]
         public DateTime CreatedAt { get; set; }
 
         [Column("updated_at")]
         public DateTime UpdatedAt { get; set; }
+
+        public UserEntity()
+        {
+            HealthData = new List<HealthRoutineEntity>();
+        }
 
     }
 }

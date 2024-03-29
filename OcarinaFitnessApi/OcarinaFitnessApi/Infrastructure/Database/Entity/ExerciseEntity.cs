@@ -4,6 +4,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace OcarinaFitnessApi.Infrastructure.Database.Entity
 {
+    [Table("exercises")]
     public class ExerciseEntity
     {
         [Key]
@@ -20,10 +21,9 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Entity
         public double Calories { get; set; }
 
         [Required]
-        [Column("health_routine_id")]
+        [Column("health_rotine_id")]
         public Guid HealthRoutineId { get; set; }
-
-        public virtual HealthRoutineEntity HealthRoutineEntity { get; set; }
+        public HealthRoutineEntity HealthRoutine { get; set; }
 
         [Column("created_at")]
         public DateTime CreatedAt { get; set; }

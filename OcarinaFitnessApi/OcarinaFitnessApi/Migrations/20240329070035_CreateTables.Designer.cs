@@ -12,8 +12,8 @@ using OcarinaFitnessApi.Infrastructure.Database.Persistence.Context;
 namespace OcarinaFitnessApi.Migrations
 {
     [DbContext(typeof(PgContext))]
-    [Migration("20240329014152_CreateTablesUserExerciseHealthRoutine")]
-    partial class CreateTablesUserExerciseHealthRoutine
+    [Migration("20240329070035_CreateTables")]
+    partial class CreateTables
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -42,7 +42,7 @@ namespace OcarinaFitnessApi.Migrations
 
                     b.Property<Guid>("HealthRoutineId")
                         .HasColumnType("uuid")
-                        .HasColumnName("health_routine_id");
+                        .HasColumnName("health_rotine_id");
 
                     b.Property<string>("Name")
                         .IsRequired()
@@ -57,7 +57,7 @@ namespace OcarinaFitnessApi.Migrations
 
                     b.HasIndex("HealthRoutineId");
 
-                    b.ToTable("ExerciseEntities");
+                    b.ToTable("exercises");
                 });
 
             modelBuilder.Entity("OcarinaFitnessApi.Infrastructure.Database.Entity.HealthRoutineEntity", b =>
@@ -89,10 +89,9 @@ namespace OcarinaFitnessApi.Migrations
 
                     b.HasKey("Id");
 
-                    b.HasIndex("UserId")
-                        .IsUnique();
+                    b.HasIndex("UserId");
 
-                    b.ToTable("HealthRoutineEntities");
+                    b.ToTable("health_routines");
                 });
 
             modelBuilder.Entity("OcarinaFitnessApi.Infrastructure.Database.Entity.UserEntity", b =>
@@ -127,40 +126,39 @@ namespace OcarinaFitnessApi.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("UserEntities");
+                    b.ToTable("users");
                 });
 
             modelBuilder.Entity("OcarinaFitnessApi.Infrastructure.Database.Entity.ExerciseEntity", b =>
                 {
-                    b.HasOne("OcarinaFitnessApi.Infrastructure.Database.Entity.HealthRoutineEntity", "HealthRoutineEntity")
-                        .WithMany("ExercisesEntities")
+                    b.HasOne("OcarinaFitnessApi.Infrastructure.Database.Entity.HealthRoutineEntity", "HealthRoutine")
+                        .WithMany("Exercises")
                         .HasForeignKey("HealthRoutineId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.Navigation("HealthRoutineEntity");
+                    b.Navigation("HealthRoutine");
                 });
 
             modelBuilder.Entity("OcarinaFitnessApi.Infrastructure.Database.Entity.HealthRoutineEntity", b =>
                 {
-                    b.HasOne("OcarinaFitnessApi.Infrastructure.Database.Entity.UserEntity", "UserEntity")
-                        .WithOne("HealthRoutine")
-                        .HasForeignKey("OcarinaFitnessApi.Infrastructure.Database.Entity.HealthRoutineEntity", "UserId")
+                    b.HasOne("OcarinaFitnessApi.Infrastructure.Database.Entity.UserEntity", "User")
+                        .WithMany("HealthData")
+                        .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.Navigation("UserEntity");
+                    b.Navigation("User");
                 });
 
             modelBuilder.Entity("OcarinaFitnessApi.Infrastructure.Database.Entity.HealthRoutineEntity", b =>
                 {
-                    b.Navigation("ExercisesEntities");
+                    b.Navigation("Exercises");
                 });
 
             modelBuilder.Entity("OcarinaFitnessApi.Infrastructure.Database.Entity.UserEntity", b =>
                 {
-                    b.Navigation("HealthRoutine")
-                        .IsRequired();
+                    b.Navigation("HealthData");
                 });
 #pragma warning restore 612, 618
         }
