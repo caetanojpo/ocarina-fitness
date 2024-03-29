@@ -18,7 +18,7 @@ namespace OcarinaFitnessApi
         public void ConfigureServices(IServiceCollection services)
         {
             services.AddControllers();
-            services.AddDbContext<UserContext>(opts =>
+            services.AddDbContext<PgContext>(opts =>
                 opts.UseNpgsql(Configuration.GetConnectionString("DbConnection")));
             services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());
             services.AddSwaggerGen();

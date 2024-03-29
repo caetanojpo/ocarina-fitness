@@ -1,4 +1,6 @@
-﻿namespace OcarinaFitnessApi.Domain.Model
+﻿using OcarinaFitnessApi.Infrastructure.Database.Entity;
+
+namespace OcarinaFitnessApi.Domain.Model
 {
     public class User
     {
@@ -6,7 +8,9 @@
         public string Name { get; set; }
         public string Email { get; set; }
         public string Password { get; set; }
+        public virtual HealthRoutineEntity HealthRoutine { get; set; }
+        public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+        public DateTime UpdatedAt { get; set; } = DateTime.UtcNow;
 
-        public User() { }
     }
 }

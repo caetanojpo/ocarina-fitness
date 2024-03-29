@@ -2,6 +2,7 @@
 using Microsoft.AspNetCore.Mvc;
 using OcarinaFitnessApi.Domain.Model;
 using OcarinaFitnessApi.Infrastructure.Http.Dto.Request.User;
+using OcarinaFitnessApi.Infrastructure.Http.Dto.Response.User;
 using OcarinaFitnessApi.UseCase.User;
 
 namespace OcarinaFitnessApi.Infrastructure.Http.Controller
@@ -26,9 +27,10 @@ namespace OcarinaFitnessApi.Infrastructure.Http.Controller
         public async Task<IActionResult> Save([FromBody] UserCreateRequest userCreateRequest)
         {
             User user = _mapper.Map<User>(userCreateRequest);
-            await _create.execute(user);
+            User createdUser = await _create.execute(user);
+            UserReadResponse userReadResponse = _mapper.Map<UserReadResponse>(createdUser);
             return CreatedAtAction(nameof(FindById),
-                new { id = user.Id }, user);
+                new { id = createdUser.Id }, userReadResponse);
 
         }
 
@@ -36,7 +38,15 @@ namespace OcarinaFitnessApi.Infrastructure.Http.Controller
         public async Task<IActionResult> FindById(Guid id)
         {
             User user = await _find.executeById(id);
-            return Ok(user);
+            UserReadResponse userReadResponse = _mapper.Map<UserReadResponse>(user);
+            return Ok(userReadResponse);
+        }
+
+        [HttpGet]
+        public async Task<IEnumerable<UserReadResponse>> FindAll()
+        {
+            List<User> users = (List<User>)await _find.executeAll();
+            return _mapper.Map<List<UserReadResponse>>(users);
         }
     }
 }

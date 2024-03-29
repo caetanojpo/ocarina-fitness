@@ -1,6 +1,9 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\OcarinaFitnessApi",
+    "\\OcarinaFitnessApi\\OcarinaFitnessApi"
   ],
+  "SelectedNode": "\\OcarinaFitnessApi\\OcarinaFitnessApi\\OcarinaFitnessApi.csproj",
   "PreviewInSolutionExplorer": false
 }

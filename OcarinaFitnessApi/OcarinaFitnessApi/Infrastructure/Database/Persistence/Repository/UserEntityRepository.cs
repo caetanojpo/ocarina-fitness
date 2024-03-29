@@ -10,13 +10,13 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Persistence.Repository
     public class UserEntityRepository : UserRepository
     {
 
-        private readonly UserContext _context;
+        private readonly PgContext _context;
         private readonly IMapper _mapper;
 
 
-        public UserEntityRepository(UserContext userContext, IMapper mapper)
+        public UserEntityRepository(PgContext pgContext, IMapper mapper)
         {
-            _context = userContext;
+            _context = pgContext;
             _mapper = mapper;
         }
 
@@ -40,11 +40,12 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Persistence.Repository
             return _mapper.Map<User>(userEntity);
         }
 
-        public async Task SaveUser(User user)
+        public async Task<User> SaveUser(User user)
         {
             UserEntity userEntity = _mapper.Map<UserEntity>(user);
             await _context.UserEntities.AddAsync(userEntity);
             await _context.SaveChangesAsync();
+            return _mapper.Map<User>(userEntity);
 
         }
 

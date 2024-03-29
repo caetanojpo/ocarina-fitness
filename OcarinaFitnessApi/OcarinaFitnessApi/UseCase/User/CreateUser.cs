@@ -14,7 +14,7 @@ namespace OcarinaFitnessApi.UseCase.User
             _find = find;
         }
 
-        public async Task execute(Domain.Model.User user)
+        public async Task<Domain.Model.User> execute(Domain.Model.User user)
         {
             var checkUserExistence = await _find.executeByEmail(user.Email);
 
@@ -23,7 +23,10 @@ namespace OcarinaFitnessApi.UseCase.User
                 throw new BadRequestException($"An User with the informed e-mail is already registered: " + user.Email);
             }
 
-            await _repository.SaveUser(user);
+            user.CreatedAt = DateTime.Now.ToUniversalTime();
+            user.UpdatedAt = DateTime.Now.ToUniversalTime();
+
+            return await _repository.SaveUser(user);
         }
     }
 }

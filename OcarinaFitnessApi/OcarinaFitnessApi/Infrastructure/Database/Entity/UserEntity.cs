@@ -22,5 +22,13 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Entity
         [Column("password")]
         public string Password { get; set; }
 
+        public virtual HealthRoutineEntity HealthRoutine { get; set; }
+
+        [Column("created_at")]
+        public DateTime CreatedAt { get; set; }
+
+        [Column("updated_at")]
+        public DateTime UpdatedAt { get; set; }
+
     }
 }
