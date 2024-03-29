@@ -26,10 +26,10 @@ namespace OcarinaFitnessApi.UseCase.Exercise
 
         public async Task<IEnumerable<Domain.Model.Exercise>> executeByHealthRoutineId(Guid healthRoutineId)
         {
-            var exercise = await _repository.FindExerciseByHealthRoutineId(healthRoutineId);
+            IEnumerable<Domain.Model.Exercise> exercises = await _repository.FindExerciseByHealthRoutineId(healthRoutineId);
 
 
-            return exercise;
+            return exercises.ToList();
         }
 
         public async Task<IEnumerable<Domain.Model.Exercise>> executeAll()

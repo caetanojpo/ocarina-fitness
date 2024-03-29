@@ -6,9 +6,11 @@ namespace OcarinaFitnessApi.Domain.Repository
     {
         Task<HealthRoutine?> FindHealthRoutineById(Guid id);
         Task<HealthRoutine?> FindHealthRoutineByUserId(Guid userId);
-        Task<IEnumerable<HealthRoutine>> FindAllHealthRoutines(string? orderBy);
-        Task<HealthRoutine> SaveHealthRoutine(HealthRoutine healthRoutine);
+        Task<HealthRoutine?> FindHealthRoutineByExercise(Guid userId, DateTime exerciseRegister);
+        Task<IEnumerable<HealthRoutine>> FindAllHealthRoutines();
+        Task<HealthRoutine> CreateHealthRoutine(HealthRoutine healthRoutine);
         Task UpdateHealthRoutine(HealthRoutine healthRoutine);
-        Task ChangeConsecutiveDays(Guid id, int days);
+
+
     }
 }

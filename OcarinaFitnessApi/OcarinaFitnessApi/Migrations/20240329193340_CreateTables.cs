@@ -18,6 +18,7 @@ namespace OcarinaFitnessApi.Migrations
                     id = table.Column<Guid>(type: "uuid", nullable: false),
                     name = table.Column<string>(type: "text", nullable: false),
                     email = table.Column<string>(type: "text", nullable: false),
+                    consecutive_days = table.Column<int>(type: "integer", nullable: false),
                     password = table.Column<string>(type: "text", nullable: false),
                     created_at = table.Column<DateTime>(type: "timestamp with time zone", nullable: false),
                     updated_at = table.Column<DateTime>(type: "timestamp with time zone", nullable: false)
@@ -32,8 +33,9 @@ namespace OcarinaFitnessApi.Migrations
                 columns: table => new
                 {
                     id = table.Column<Guid>(type: "uuid", nullable: false),
-                    consecutive_days = table.Column<int>(type: "integer", nullable: false),
                     total_calories_burned = table.Column<double>(type: "double precision", nullable: false),
+                    minimum_daily_calories_to_burn = table.Column<double>(type: "double precision", nullable: false),
+                    minimum_achieved = table.Column<bool>(type: "boolean", nullable: false),
                     user_id = table.Column<Guid>(type: "uuid", nullable: false),
                     created_at = table.Column<DateTime>(type: "timestamp with time zone", nullable: false),
                     updated_at = table.Column<DateTime>(type: "timestamp with time zone", nullable: false)

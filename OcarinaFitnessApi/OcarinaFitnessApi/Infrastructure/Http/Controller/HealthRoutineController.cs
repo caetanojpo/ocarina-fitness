@@ -18,7 +18,7 @@ namespace OcarinaFitnessApi.Infrastructure.Http.Controller
         private readonly UpdateHealthRoutine _update;
         private readonly IMapper _mapper;
 
-        public HealthRoutineController(FindHealthRoutine find, IMapper mapper, UpdateHealthRoutine update)
+        public HealthRoutineController(FindHealthRoutine find, UpdateHealthRoutine update, IMapper mapper)
         {
             _find = find;
             _mapper = mapper;
@@ -35,18 +35,19 @@ namespace OcarinaFitnessApi.Infrastructure.Http.Controller
         }
 
         [HttpGet]
-        public async Task<IEnumerable<HealthRoutineReadAllResponse>> FindAll([FromQuery] string? orderBy = "")
+        public async Task<IEnumerable<HealthRoutineReadAllResponse>> FindAll()
         {
-            List<HealthRoutine> healthRoutines = (List<HealthRoutine>)await _find.executeAll(orderBy);
+            List<HealthRoutine> healthRoutines = (List<HealthRoutine>)await _find.executeAll();
             return _mapper.Map<List<HealthRoutineReadAllResponse>>(healthRoutines);
         }
 
-        [HttpPatch("consecutive/{id}")]
-        public async Task<IActionResult> ChangeConsecutiveDays(Guid id, [FromBody] int days)
+        [HttpPatch("{id}")]
+        public async Task<IActionResult> UpdateMinimumCaloriesBurn(Guid id, [FromBody] HealthRoutineUpdateMinimumCaloriesRequest healthRoutineData)
         {
-            await _update.executeChangeDays(id, days);
-            
+            double newMinimum = healthRoutineData.NewMinimum;
+            await _update.updateMinimumCalories(id, newMinimum);
             return NoContent();
         }
+
     }
 }

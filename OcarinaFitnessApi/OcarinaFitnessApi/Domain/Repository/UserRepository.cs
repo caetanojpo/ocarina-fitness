@@ -8,7 +8,7 @@ namespace OcarinaFitnessApi.Domain.Repository
         Task<User?> FindUserByEmail(string email);
         Task<IEnumerable<User>> FindAll();
         Task<User> SaveUser(User user);
-        Task UpdateUser();
+        Task UpdateUser(User user);
         Task RemoveUser(User user);
     }
 }

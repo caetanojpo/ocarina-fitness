@@ -1,15 +1,19 @@
-﻿using OcarinaFitnessApi.Domain.Exception;
+﻿using Microsoft.EntityFrameworkCore.Metadata.Internal;
+using OcarinaFitnessApi.Domain.Exception;
 using OcarinaFitnessApi.Domain.Repository;
+using OcarinaFitnessApi.UseCase.Exercise;
 
 namespace OcarinaFitnessApi.UseCase.HealthRoutine
 {
     public class FindHealthRoutine
     {
         private readonly HealthRoutineRepository _repository;
+        private readonly FindExercise _findExercise;
 
-        public FindHealthRoutine(HealthRoutineRepository repository)
+        public FindHealthRoutine(HealthRoutineRepository repository, FindExercise findExercise)
         {
             _repository = repository;
+            this._findExercise = findExercise;
         }
 
         public async Task<Domain.Model.HealthRoutine?> executeById(Guid id)
@@ -20,6 +24,10 @@ namespace OcarinaFitnessApi.UseCase.HealthRoutine
             {
                 throw new ObjectNotFoundException("Health Routine", id);
             }
+
+            IEnumerable<Domain.Model.Exercise> exercises = await _findExercise.executeByHealthRoutineId(healthRoutine.Id);
+
+            healthRoutine.Exercises = exercises;
 
 
             return healthRoutine;
@@ -32,9 +40,16 @@ namespace OcarinaFitnessApi.UseCase.HealthRoutine
             return healthRoutine;
         }
 
-        public async Task<IEnumerable<Domain.Model.HealthRoutine>> executeAll(string? orderBy)
+        public async Task<Domain.Model.HealthRoutine?> executeByExercise(Guid userId, DateTime exerciseRegister)
         {
-            return await _repository.FindAllHealthRoutines(orderBy);
+            var healthRoutine = await _repository.FindHealthRoutineByUserId(userId);
+
+            return healthRoutine;
+        }
+
+        public async Task<IEnumerable<Domain.Model.HealthRoutine>> executeAll()
+        {
+            return await _repository.FindAllHealthRoutines();
         }
     }
 }

@@ -12,8 +12,6 @@ namespace OcarinaFitnessApi.Infrastructure.Http.Dto.Response
 
         public double Calories { get; set; }
 
-        public Guid HealthRoutineId { get; set; }
-
         public DateTime CreatedAt { get; set; }
  
         public DateTime UpdatedAt { get; set; }

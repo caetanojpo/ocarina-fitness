@@ -30,13 +30,13 @@ namespace OcarinaFitnessApi
             services.AddScoped<HealthRoutineRepository, HealthRoutineEntityRepository>();
             services.AddTransient<CreateUser>();
             services.AddTransient<FindUser>();
+            services.AddTransient<UpdateUser>();
             services.AddTransient<CreateExercise>();
             services.AddTransient<FindExercise>();
-            services.AddTransient<CreateHealthRoutine>();
             services.AddTransient<FindHealthRoutine>();
             services.AddTransient<UpdateHealthRoutine>();
-
-
+            services.AddTransient<CreateHealthRoutine>();
+            services.AddTransient<ValidateConsecutiveDays>();
         }
 
         public void Configure(IApplicationBuilder app, IWebHostEnvironment env)

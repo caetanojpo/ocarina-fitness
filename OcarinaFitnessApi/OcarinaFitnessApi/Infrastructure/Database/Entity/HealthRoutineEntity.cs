@@ -13,23 +13,31 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Entity
         public Guid Id { get; set; }
 
         [Required]
-        [Column("consecutive_days")]
-        public int ConsecutiveDays { get; set; }
-
-        [Required]
         [Column("total_calories_burned")]
         public double TotalCaloriesBurned { get; set; }
+
+        [Required]
+        [Column("minimum_daily_calories_to_burn")]
+        public double MinimumDailyCaloriesToBurn { get; set; } = 300.0;
+
+        [Required]
+        [Column("minimum_achieved")]
+        public bool MinimumAchieved { get; set; } = false;
 
         [Column("user_id")]
         public Guid UserId { get; set; }
         public UserEntity User { get; set; }
-        public ICollection<ExerciseEntity> Exercises { get; set; }
-
+        public IEnumerable<ExerciseEntity> Exercises { get; set; }
 
         [Column("created_at")]
         public DateTime CreatedAt { get; set; }
 
         [Column("updated_at")]
         public DateTime UpdatedAt { get; set; }
+
+        public void hasMinimumAchieved()
+        {
+            this.MinimumAchieved =  this.TotalCaloriesBurned > this.MinimumDailyCaloriesToBurn;
+        }
     }
 }

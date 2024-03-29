@@ -19,14 +19,14 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Persistence.Context
         {
 
             modelBuilder.Entity<UserEntity>()
-                       .HasMany(u => u.HealthData) // One-to-many relationship
+                       .HasMany(u => u.HealthData)
                        .WithOne(h => h.User)
                        .HasForeignKey(h => h.UserId);
 
             modelBuilder.Entity<HealthRoutineEntity>()
-                .HasMany(h => h.Exercises) // One-to-many relationship
-                .WithOne(e => e.HealthRoutine)
-                .HasForeignKey(e => e.HealthRoutineId);
+                       .HasMany(h => h.Exercises)
+                       .WithOne(e => e.HealthRoutine)
+                       .HasForeignKey(e => e.HealthRoutineId);
 
 
 

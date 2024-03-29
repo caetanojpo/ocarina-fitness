@@ -3,92 +3,24 @@
   "WorkspaceRootPath": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\database\\persistence\\repository\\healthroutineentityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\database\\persistence\\repository\\healthroutineentityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\usecase\\healthroutine\\updatehealthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\usecase\\healthroutine\\updatehealthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\http\\controller\\healthroutinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\http\\controller\\healthroutinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\database\\persistence\\repository\\healthroutineentityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\database\\persistence\\repository\\healthroutineentityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\usecase\\healthroutine\\updatehealthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\usecase\\healthroutine\\updatehealthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\usecase\\healthroutine\\validateconsecutivedays.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\usecase\\healthroutine\\validateconsecutivedays.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\database\\persistence\\repository\\exerciseentityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\database\\persistence\\repository\\exerciseentityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\domain\\repository\\healthroutinerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\domain\\repository\\healthroutinerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\database\\entity\\healthroutineentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\database\\entity\\healthroutineentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\domain\\model\\healthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\domain\\model\\healthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\usecase\\healthroutine\\findhealthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\usecase\\healthroutine\\findhealthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\domain\\model\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\domain\\model\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\http\\controller\\exercisecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\http\\controller\\exercisecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\domain\\repository\\exerciserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\domain\\repository\\exerciserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\usecase\\exercise\\createexercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\usecase\\exercise\\createexercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Migrations\\20240329070035_CreateTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:OcarinaFitnessApi\\Migrations\\20240329070035_CreateTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\usecase\\healthroutine\\createhealthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\usecase\\healthroutine\\createhealthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\http\\controller\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\http\\controller\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\http\\dto\\response\\exercisereadresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\http\\dto\\response\\exercisereadresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\database\\entity\\exerciseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\database\\entity\\exerciseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\database\\entity\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\database\\entity\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Migrations\\20240329064446_CreateTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:OcarinaFitnessApi\\Migrations\\20240329064446_CreateTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Migrations\\20240329064323_CreateTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:OcarinaFitnessApi\\Migrations\\20240329064323_CreateTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\database\\persistence\\context\\pgcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\database\\persistence\\context\\pgcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\usecase\\user\\updateuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\usecase\\user\\updateuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\database\\persistence\\repository\\userentityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -99,48 +31,80 @@
       "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\domain\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Migrations\\20240329064042_CreateTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:OcarinaFitnessApi\\Migrations\\20240329064042_CreateTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\domain\\repository\\healthroutinerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\domain\\repository\\healthroutinerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\mapper\\exercisemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\mapper\\exercisemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\database\\entity\\healthroutineentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\database\\entity\\healthroutineentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\usecase\\healthroutine\\createhealthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\usecase\\healthroutine\\createhealthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\usecase\\exercise\\createexercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\usecase\\exercise\\createexercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\domain\\model\\healthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\domain\\model\\healthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\http\\dto\\request\\healthroutineupdateminimumcaloriesrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\http\\dto\\request\\healthroutineupdateminimumcaloriesrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\http\\dto\\response\\healthroutinereadallresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\http\\dto\\response\\healthroutinereadallresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\http\\dto\\response\\healthroutinereadresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\http\\dto\\response\\healthroutinereadresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\mapper\\healthroutinemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\mapper\\healthroutinemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\mapper\\usermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\mapper\\usermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\usecase\\user\\finduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\usecase\\user\\finduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\usecase\\user\\createuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\usecase\\user\\createuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\http\\dto\\response\\exercisereadhealthroutineresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\http\\dto\\response\\exercisereadhealthroutineresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\http\\dto\\response\\userreadresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\http\\dto\\response\\userreadresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\http\\dto\\request\\healthroutinecreaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\http\\dto\\request\\healthroutinecreaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\http\\dto\\request\\exercisecreaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\http\\dto\\request\\exercisecreaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\usecase\\healthroutine\\findhealthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\usecase\\healthroutine\\findhealthroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\http\\dto\\response\\healthroutinereadresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\http\\dto\\response\\healthroutinereadresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\http\\dto\\response\\exercisereadresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\http\\dto\\response\\exercisereadresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\database\\entity\\exerciseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\database\\entity\\exerciseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\domain\\repository\\exerciserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\domain\\repository\\exerciserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\domain\\model\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\domain\\model\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\domain\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\domain\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|d:\\jo\u00E3o pedro\\programa\u00E7\u00E3o\\.net\\joao-caetano\\ocarinafitnessapi\\ocarinafitnessapi\\infrastructure\\database\\entity\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC7C730-2061-4110-985B-DCB9ED5F51B2}|OcarinaFitnessApi\\OcarinaFitnessApi.csproj|solutionrelative:ocarinafitnessapi\\infrastructure\\database\\entity\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -150,84 +114,149 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 13,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "FindHealthRoutine.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\HealthRoutine\\FindHealthRoutine.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\UseCase\\HealthRoutine\\FindHealthRoutine.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\HealthRoutine\\FindHealthRoutine.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\UseCase\\HealthRoutine\\FindHealthRoutine.cs",
-              "ViewState": "AQIAAAcAAAAAAAAAAAAAABgAAAAgAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T07:17:59.415Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "HealthRoutine.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Model\\HealthRoutine.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Domain\\Model\\HealthRoutine.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Model\\HealthRoutine.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Domain\\Model\\HealthRoutine.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAYAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:15:06.547Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "HealthRoutineRepository.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Repository\\HealthRoutineRepository.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Domain\\Repository\\HealthRoutineRepository.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Repository\\HealthRoutineRepository.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Domain\\Repository\\HealthRoutineRepository.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAsAAAAiAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:36:14.415Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Exercise.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Model\\Exercise.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Domain\\Model\\Exercise.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Model\\Exercise.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Domain\\Model\\Exercise.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:15:07.52Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "HealthRoutineEntityRepository.cs",
               "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\HealthRoutineEntityRepository.cs",
               "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\HealthRoutineEntityRepository.cs",
               "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\HealthRoutineEntityRepository.cs",
               "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\HealthRoutineEntityRepository.cs",
-              "ViewState": "AQIAAA4AAAAAAAAAAAAQwBgAAAAMAAAA",
+              "ViewState": "AQIAAC4AAAAAAAAAAAAWwDwAAAAMAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:06:37.403Z",
+              "WhenOpened": "2024-03-29T20:10:16.769Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "HealthRoutineEntity.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\HealthRoutineEntity.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\HealthRoutineEntity.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\HealthRoutineEntity.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\HealthRoutineEntity.cs",
-              "ViewState": "AQIAAAgAAAAAAAAAAAAQwBYAAAAbAAAA",
+              "DocumentIndex": 5,
+              "Title": "UserEntityRepository.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\UserEntityRepository.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\UserEntityRepository.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\UserEntityRepository.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\UserEntityRepository.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAIwDkAAAAIAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:39:51.412Z",
+              "WhenOpened": "2024-03-29T20:06:59.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateUser.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\User\\UpdateUser.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\UseCase\\User\\UpdateUser.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\User\\UpdateUser.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\UseCase\\User\\UpdateUser.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAD4vx4AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T19:52:29.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ValidateConsecutiveDays.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\HealthRoutine\\ValidateConsecutiveDays.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\UseCase\\HealthRoutine\\ValidateConsecutiveDays.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\HealthRoutine\\ValidateConsecutiveDays.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\UseCase\\HealthRoutine\\ValidateConsecutiveDays.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwB0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T19:22:51.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateHealthRoutine.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\HealthRoutine\\CreateHealthRoutine.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\UseCase\\HealthRoutine\\CreateHealthRoutine.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\HealthRoutine\\CreateHealthRoutine.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\UseCase\\HealthRoutine\\CreateHealthRoutine.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAxwB0AAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T19:20:04.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateExercise.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\Exercise\\CreateExercise.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\UseCase\\Exercise\\CreateExercise.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\Exercise\\CreateExercise.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\UseCase\\Exercise\\CreateExercise.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAB0AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T19:19:51.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Startup.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Startup.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Startup.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Startup.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAwwBcAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T19:16:50.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ExerciseReadHealthRoutineResponse.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadHealthRoutineResponse.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadHealthRoutineResponse.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadHealthRoutineResponse.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadHealthRoutineResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T19:14:06.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HealthRoutineCreateRequest.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Request\\HealthRoutineCreateRequest.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Request\\HealthRoutineCreateRequest.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Request\\HealthRoutineCreateRequest.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Request\\HealthRoutineCreateRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T19:14:02.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ExerciseCreateRequest.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Request\\ExerciseCreateRequest.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Request\\ExerciseCreateRequest.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Request\\ExerciseCreateRequest.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Request\\ExerciseCreateRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T19:14:00.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HealthRoutineUpdateMinimumCaloriesRequest.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Request\\HealthRoutineUpdateMinimumCaloriesRequest.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Request\\HealthRoutineUpdateMinimumCaloriesRequest.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Request\\HealthRoutineUpdateMinimumCaloriesRequest.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Request\\HealthRoutineUpdateMinimumCaloriesRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T19:13:28.932Z",
               "EditorCaption": ""
             },
             {
@@ -238,373 +267,191 @@
               "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Http\\Controller\\HealthRoutineController.cs",
               "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Controller\\HealthRoutineController.cs",
               "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Http\\Controller\\HealthRoutineController.cs",
-              "ViewState": "AQIAABwAAAAAAAAAAAAgwCsAAAAdAAAA",
+              "ViewState": "AQIAABwAAAAAAAAAAAAgwC8AAAAvAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T05:59:12.078Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ExerciseEntityRepository.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\ExerciseEntityRepository.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\ExerciseEntityRepository.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\ExerciseEntityRepository.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\ExerciseEntityRepository.cs",
-              "ViewState": "AQIAABEAAAAAAAAAAAAQwBwAAAAIAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:34:51.21Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "CreateExercise.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\Exercise\\CreateExercise.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\UseCase\\Exercise\\CreateExercise.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\Exercise\\CreateExercise.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\UseCase\\Exercise\\CreateExercise.cs",
-              "ViewState": "AQIAAAcAAAAAAAAAAAAkwCQAAAAMAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:11:47.747Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "CreateHealthRoutine.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\HealthRoutine\\CreateHealthRoutine.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\UseCase\\HealthRoutine\\CreateHealthRoutine.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\HealthRoutine\\CreateHealthRoutine.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\UseCase\\HealthRoutine\\CreateHealthRoutine.cs",
-              "ViewState": "AQIAAAQAAAAAAAAAAAAUwBYAAAAJAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:11:47.755Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ExerciseController.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Controller\\ExerciseController.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Http\\Controller\\ExerciseController.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Controller\\ExerciseController.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Http\\Controller\\ExerciseController.cs",
-              "ViewState": "AQIAABsAAAAAAAAAAAAowC4AAAAMAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:03:25.467Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ExerciseRepository.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Repository\\ExerciseRepository.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Domain\\Repository\\ExerciseRepository.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Repository\\ExerciseRepository.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Domain\\Repository\\ExerciseRepository.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAcAAABBAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:38:12.423Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "20240329070035_CreateTables.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Migrations\\20240329070035_CreateTables.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Migrations\\20240329070035_CreateTables.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Migrations\\20240329070035_CreateTables.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Migrations\\20240329070035_CreateTables.cs",
-              "ViewState": "AQIAADEAAAAAAAAAAAAgwAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T07:00:35.496Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ExerciseReadResponse.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadResponse.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadResponse.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadResponse.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadResponse.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAlAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:33:46.578Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "ExerciseEntity.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\ExerciseEntity.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\ExerciseEntity.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\ExerciseEntity.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\ExerciseEntity.cs",
-              "ViewState": "AQIAAAMAAAAAAAAAAAAAABMAAAAcAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:15:01.739Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "UserController.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Controller\\UserController.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Http\\Controller\\UserController.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Controller\\UserController.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Http\\Controller\\UserController.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:51:49.794Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "PgContext.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Context\\PgContext.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Context\\PgContext.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Context\\PgContext.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Context\\PgContext.cs",
-              "ViewState": "AQIAAAMAAAAAAAAAAAAAACAAAAAFAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:15:41.978Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "UserRepository.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Repository\\UserRepository.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Domain\\Repository\\UserRepository.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Repository\\UserRepository.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Domain\\Repository\\UserRepository.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:42:22.408Z",
+              "WhenOpened": "2024-03-29T19:12:01.975Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
-              "Title": "UserEntity.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\UserEntity.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\UserEntity.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\UserEntity.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\UserEntity.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAABAAAA",
+              "Title": "FindHealthRoutine.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\HealthRoutine\\FindHealthRoutine.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\UseCase\\HealthRoutine\\FindHealthRoutine.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\HealthRoutine\\FindHealthRoutine.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\UseCase\\HealthRoutine\\FindHealthRoutine.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA0AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:35:13.054Z",
+              "WhenOpened": "2024-03-29T19:09:36.112Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "UserEntityRepository.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\UserEntityRepository.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\UserEntityRepository.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\UserEntityRepository.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Database\\Persistence\\Repository\\UserEntityRepository.cs",
-              "ViewState": "AQIAACYAAAAAAAAAAAAIwAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:42:34.551Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "20240329064323_CreateTables.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Migrations\\20240329064323_CreateTables.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Migrations\\20240329064323_CreateTables.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Migrations\\20240329064323_CreateTables.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Migrations\\20240329064323_CreateTables.cs",
-              "ViewState": "AQIAAAMAAAAAAAAAAAAAABAAAAARAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:43:23.918Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "20240329064446_CreateTables.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Migrations\\20240329064446_CreateTables.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Migrations\\20240329064446_CreateTables.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Migrations\\20240329064446_CreateTables.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Migrations\\20240329064446_CreateTables.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:44:46.499Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "20240329064042_CreateTables.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Migrations\\20240329064042_CreateTables.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Migrations\\20240329064042_CreateTables.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Migrations\\20240329064042_CreateTables.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Migrations\\20240329064042_CreateTables.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAKAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:40:42.257Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Startup.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Startup.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Startup.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Startup.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Startup.cs",
-              "ViewState": "AQIAAA8AAAAAAAAAAAAiwCIAAAA5AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T05:57:53.511Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "ExerciseMapper.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Mapper\\ExerciseMapper.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Mapper\\ExerciseMapper.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Mapper\\ExerciseMapper.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Mapper\\ExerciseMapper.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAyAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T05:55:54.53Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "UpdateHealthRoutine.cs",
               "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\HealthRoutine\\UpdateHealthRoutine.cs",
               "RelativeDocumentMoniker": "OcarinaFitnessApi\\UseCase\\HealthRoutine\\UpdateHealthRoutine.cs",
               "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\HealthRoutine\\UpdateHealthRoutine.cs",
               "RelativeToolTip": "OcarinaFitnessApi\\UseCase\\HealthRoutine\\UpdateHealthRoutine.cs",
-              "ViewState": "AQIAABcAAAAAAAAAAAAQwDEAAAAIAAAA",
+              "ViewState": "AQIAABcAAAAAAAAAAAAjwCoAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:11:47.763Z",
+              "WhenOpened": "2024-03-29T19:09:49.201Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 14,
               "Title": "HealthRoutineReadAllResponse.cs",
               "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\HealthRoutineReadAllResponse.cs",
               "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\HealthRoutineReadAllResponse.cs",
               "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\HealthRoutineReadAllResponse.cs",
               "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\HealthRoutineReadAllResponse.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:33:35.355Z",
+              "WhenOpened": "2024-03-29T19:07:59.658Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 19,
               "Title": "HealthRoutineReadResponse.cs",
               "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\HealthRoutineReadResponse.cs",
               "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\HealthRoutineReadResponse.cs",
               "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\HealthRoutineReadResponse.cs",
               "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\HealthRoutineReadResponse.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAADAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAxAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:21:41.315Z",
+              "WhenOpened": "2024-03-29T19:07:38.921Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "HealthRoutineMapper.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Mapper\\HealthRoutineMapper.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Mapper\\HealthRoutineMapper.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Mapper\\HealthRoutineMapper.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Mapper\\HealthRoutineMapper.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAABDAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T05:55:30.649Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "UserMapper.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Mapper\\UserMapper.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Mapper\\UserMapper.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Mapper\\UserMapper.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Mapper\\UserMapper.cs",
+              "DocumentIndex": 20,
+              "Title": "ExerciseReadResponse.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadResponse.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadResponse.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadResponse.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadResponse.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T05:56:20.777Z",
+              "WhenOpened": "2024-03-29T19:07:15.334Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "FindUser.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\User\\FindUser.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\UseCase\\User\\FindUser.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\User\\FindUser.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\UseCase\\User\\FindUser.cs",
+              "DocumentIndex": 21,
+              "Title": "ExerciseEntity.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\ExerciseEntity.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\ExerciseEntity.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\ExerciseEntity.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\ExerciseEntity.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAQwBkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T19:07:11.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Domain\\Repository\\UserRepository.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Domain\\Repository\\UserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAoAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T19:07:06.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HealthRoutineRepository.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Repository\\HealthRoutineRepository.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Domain\\Repository\\HealthRoutineRepository.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Repository\\HealthRoutineRepository.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Domain\\Repository\\HealthRoutineRepository.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAEwAsAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T19:07:05.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ExerciseRepository.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Repository\\ExerciseRepository.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Domain\\Repository\\ExerciseRepository.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Repository\\ExerciseRepository.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Domain\\Repository\\ExerciseRepository.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:34:56.26Z",
+              "WhenOpened": "2024-03-29T19:07:04.628Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "CreateUser.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\User\\CreateUser.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\UseCase\\User\\CreateUser.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\UseCase\\User\\CreateUser.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\UseCase\\User\\CreateUser.cs",
+              "DocumentIndex": 23,
+              "Title": "Exercise.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Model\\Exercise.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Domain\\Model\\Exercise.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Model\\Exercise.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Domain\\Model\\Exercise.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:34:55.145Z",
+              "WhenOpened": "2024-03-29T19:07:02.698Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "ExerciseReadHealthRoutineResponse.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadHealthRoutineResponse.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadHealthRoutineResponse.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadHealthRoutineResponse.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\ExerciseReadHealthRoutineResponse.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "DocumentIndex": 12,
+              "Title": "HealthRoutine.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Model\\HealthRoutine.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Domain\\Model\\HealthRoutine.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Model\\HealthRoutine.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Domain\\Model\\HealthRoutine.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAABcAAAA5AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:33:45.761Z",
+              "WhenOpened": "2024-03-29T19:06:58.018Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "UserReadResponse.cs",
-              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\UserReadResponse.cs",
-              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\UserReadResponse.cs",
-              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\UserReadResponse.cs",
-              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Http\\Dto\\Response\\UserReadResponse.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:22:25.575Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 24,
               "Title": "User.cs",
               "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Model\\User.cs",
               "RelativeDocumentMoniker": "OcarinaFitnessApi\\Domain\\Model\\User.cs",
               "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Domain\\Model\\User.cs",
               "RelativeToolTip": "OcarinaFitnessApi\\Domain\\Model\\User.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAzAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-29T06:15:17.252Z",
+              "WhenOpened": "2024-03-29T19:06:45.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserEntity.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\UserEntity.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\UserEntity.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\UserEntity.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\UserEntity.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAgwBkAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T19:06:32.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HealthRoutineEntity.cs",
+              "DocumentMoniker": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\HealthRoutineEntity.cs",
+              "RelativeDocumentMoniker": "OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\HealthRoutineEntity.cs",
+              "ToolTip": "D:\\Jo\u00E3o Pedro\\Programa\u00E7\u00E3o\\.Net\\joao-caetano\\OcarinaFitnessApi\\OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\HealthRoutineEntity.cs",
+              "RelativeToolTip": "OcarinaFitnessApi\\Infrastructure\\Database\\Entity\\HealthRoutineEntity.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAIA6wBQAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-29T19:06:28.484Z",
               "EditorCaption": ""
             }
           ]

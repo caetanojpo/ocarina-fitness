@@ -23,6 +23,7 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Entity
         [Required]
         [Column("health_rotine_id")]
         public Guid HealthRoutineId { get; set; }
+
         public HealthRoutineEntity HealthRoutine { get; set; }
 
         [Column("created_at")]

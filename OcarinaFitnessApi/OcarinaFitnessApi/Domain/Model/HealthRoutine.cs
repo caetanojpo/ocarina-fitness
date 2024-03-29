@@ -3,11 +3,12 @@
     public class HealthRoutine
     {
         public Guid Id { get; set; }
-        public int ConsecutiveDays { get; set; }
         public double TotalCaloriesBurned { get; set; }
+        public double MinimumDailyCaloriesToBurn { get; set; }
+        public bool MinimumAchieved { get; set; }
         public Guid UserId { get; set; }
         public User User { get; set; }
-        public ICollection<Exercise> Exercises { get; set; }
+        public IEnumerable<Exercise> Exercises { get; set; }
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
         public DateTime UpdatedAt { get; set; } = DateTime.UtcNow;
 
@@ -16,12 +17,20 @@
             Exercises = new List<Exercise>(); 
         }
 
-        public HealthRoutine( double totalCaloriesBurned, Guid userId)
+        public HealthRoutine( double totalCaloriesBurned, Guid userId, double minimumCalories = 300)
         {
-            ConsecutiveDays = 0;
             TotalCaloriesBurned = totalCaloriesBurned;
+            MinimumAchieved = totalCaloriesBurned > minimumCalories ? true : false;
+            MinimumDailyCaloriesToBurn = minimumCalories;
             UserId = userId;
             Exercises = new List<Exercise>();
         }
+
+        public void hasMinimumAchieved()
+        {
+            this.MinimumAchieved = this.TotalCaloriesBurned > this.MinimumDailyCaloriesToBurn;
+        }
+
+
     }
 }

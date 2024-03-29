@@ -1,6 +1,5 @@
-﻿using OcarinaFitnessApi.Domain.Exception;
-using OcarinaFitnessApi.Domain.Repository;
-using OcarinaFitnessApi.UseCase.User;
+﻿using OcarinaFitnessApi.Domain.Repository;
+using OcarinaFitnessApi.UseCase.Exercise;
 
 namespace OcarinaFitnessApi.UseCase.HealthRoutine
 {
@@ -8,29 +7,26 @@ namespace OcarinaFitnessApi.UseCase.HealthRoutine
     {
         private readonly HealthRoutineRepository _repository;
         private readonly FindHealthRoutine _find;
-        private readonly FindUser _findUser;
+        private readonly ValidateConsecutiveDays _validateConsecutiveDays;
 
-        public UpdateHealthRoutine(HealthRoutineRepository repository, FindHealthRoutine find, FindUser findUser)
+        public UpdateHealthRoutine(HealthRoutineRepository repository, FindHealthRoutine find, ValidateConsecutiveDays validateConsecutiveDays)
         {
             _repository = repository;
             _find = find;
-            _findUser = findUser;
+            _validateConsecutiveDays = validateConsecutiveDays;
         }
 
-        public async Task<Domain.Model.HealthRoutine> executeByExercise(Domain.Model.HealthRoutine foundHealthRoutine, Domain.Model.Exercise exercise)
+        public async Task<Domain.Model.HealthRoutine> execute(Domain.Model.HealthRoutine foundHealthRoutine, Domain.Model.Exercise exercise)
         {
-            
+
             foundHealthRoutine.TotalCaloriesBurned += exercise.Calories;
 
             var timeSpan = DateTime.UtcNow - foundHealthRoutine.UpdatedAt;
-            var daysFromLastUpdate = timeSpan.TotalDays;
 
-            if (daysFromLastUpdate >= 1 && daysFromLastUpdate < 2)
+            if (!foundHealthRoutine.MinimumAchieved)
             {
-                foundHealthRoutine.ConsecutiveDays++;
-            } else if (daysFromLastUpdate >= 2)
-            {
-                foundHealthRoutine.ConsecutiveDays = 0;
+                foundHealthRoutine.hasMinimumAchieved();
+                await _validateConsecutiveDays.execute(foundHealthRoutine.UserId);
             }
 
             foundHealthRoutine.UpdatedAt = DateTime.UtcNow;
@@ -39,14 +35,19 @@ namespace OcarinaFitnessApi.UseCase.HealthRoutine
 
             return foundHealthRoutine;
         }
-        public async Task executeSave(Domain.Model.HealthRoutine foundHealthRoutine )
-        {
-            await _repository.UpdateHealthRoutine(foundHealthRoutine);
-        }
 
-        public async Task executeChangeDays(Guid id, int days)
-        {
-            await _repository.ChangeConsecutiveDays(id, days);
+        public async Task updateMinimumCalories(Guid id, double newMinimum) {
+
+
+            Domain.Model.HealthRoutine routine = await _find.executeById(id);
+
+      
+            routine.MinimumDailyCaloriesToBurn = newMinimum;
+            bool stillBeatingTheMinimum = routine.TotalCaloriesBurned > newMinimum;
+            routine.MinimumAchieved = stillBeatingTheMinimum;
+
+            await _repository.UpdateHealthRoutine(routine);
+
         }
     }
 }

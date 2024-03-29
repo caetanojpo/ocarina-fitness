@@ -19,19 +19,19 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Persistence.Repository
             _mapper = mapper;
         }
 
-        public async Task ChangeConsecutiveDays(Guid id, int days)
-        {
-            HealthRoutineEntity? healthRoutineEntity = await _context.HealthRoutineEntities.FirstOrDefaultAsync(healthRoutine => healthRoutine.Id == id);
-            healthRoutineEntity.ConsecutiveDays = days;
-            _context.SaveChanges();
-        }
-
-        public async Task<IEnumerable<HealthRoutine>> FindAllHealthRoutines(string? orderBy)
+        public async Task<IEnumerable<HealthRoutine>> FindAllHealthRoutines()
         {
 
             List<HealthRoutineEntity> healthRoutineEntities = await _context.HealthRoutineEntities
-                .OrderByDescending(hr => orderBy == "calories" ? hr.TotalCaloriesBurned : hr.ConsecutiveDays).ToListAsync();
+                .OrderByDescending(hr => hr.TotalCaloriesBurned).ToListAsync();
             return _mapper.Map<List<HealthRoutine>>(healthRoutineEntities);
+        }
+
+        public async Task<HealthRoutine?> FindHealthRoutineByExercise(Guid userId, DateTime exerciseRegister)
+        {
+            HealthRoutineEntity? healthRoutineEntity = await _context.HealthRoutineEntities.Where(hr => hr.UserId == userId)
+                .FirstOrDefaultAsync(hr => hr.CreatedAt.Date == exerciseRegister.Date);
+            return _mapper.Map<HealthRoutine>(healthRoutineEntity);
         }
 
         public async Task<HealthRoutine?> FindHealthRoutineById(Guid id)
@@ -47,7 +47,7 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Persistence.Repository
             return _mapper.Map<HealthRoutine>(healthRoutineEntity);
         }
 
-        public async Task<HealthRoutine> SaveHealthRoutine(HealthRoutine healthRoutine)
+        public async Task<HealthRoutine> CreateHealthRoutine(HealthRoutine healthRoutine)
         {
             HealthRoutineEntity healthRoutineEntity = _mapper.Map<HealthRoutineEntity>(healthRoutine);
             await _context.HealthRoutineEntities.AddAsync(healthRoutineEntity);
@@ -61,6 +61,7 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Persistence.Repository
             _mapper.Map(healthRoutine, entity);
             await _context.SaveChangesAsync();
         }
+
 
     }
 }

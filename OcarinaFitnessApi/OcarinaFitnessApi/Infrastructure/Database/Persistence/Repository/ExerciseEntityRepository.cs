@@ -40,7 +40,7 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Persistence.Repository
             return _mapper.Map<Exercise>(exerciseEntity);
         }
 
-        public async Task<Exercise> SaveExercise(Exercise exercise)
+        public async Task<Exercise> CreateExercise(Exercise exercise)
         {
             ExerciseEntity exerciseEntity = _mapper.Map<ExerciseEntity>(exercise);
             await _context.ExerciseEntities.AddAsync(exerciseEntity);
@@ -48,9 +48,12 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Persistence.Repository
             return _mapper.Map<Exercise>(exerciseEntity);
         }
 
-        public async Task UpdateExercise()
+        public async Task Save(Exercise exercise)
         {
+            ExerciseEntity exerciseEntity = _mapper.Map<ExerciseEntity>(exercise);
             await _context.SaveChangesAsync();
         }
+
+
     }
 }

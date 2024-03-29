@@ -64,13 +64,17 @@ namespace OcarinaFitnessApi.Migrations
                         .HasColumnType("uuid")
                         .HasColumnName("id");
 
-                    b.Property<int>("ConsecutiveDays")
-                        .HasColumnType("integer")
-                        .HasColumnName("consecutive_days");
-
                     b.Property<DateTime>("CreatedAt")
                         .HasColumnType("timestamp with time zone")
                         .HasColumnName("created_at");
+
+                    b.Property<bool>("MinimumAchieved")
+                        .HasColumnType("boolean")
+                        .HasColumnName("minimum_achieved");
+
+                    b.Property<double>("MinimumDailyCaloriesToBurn")
+                        .HasColumnType("double precision")
+                        .HasColumnName("minimum_daily_calories_to_burn");
 
                     b.Property<double>("TotalCaloriesBurned")
                         .HasColumnType("double precision")
@@ -97,6 +101,10 @@ namespace OcarinaFitnessApi.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uuid")
                         .HasColumnName("id");
+
+                    b.Property<int>("ConsecutiveDays")
+                        .HasColumnType("integer")
+                        .HasColumnName("consecutive_days");
 
                     b.Property<DateTime>("CreatedAt")
                         .HasColumnType("timestamp with time zone")

@@ -19,7 +19,11 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Entity
         [Column("email")]
         public string Email { get; set; }
 
-        public ICollection<HealthRoutineEntity> HealthData { get; set; }
+        [Required]
+        [Column("consecutive_days")]
+        public int ConsecutiveDays {  get; set; }
+
+        public IEnumerable<HealthRoutineEntity> HealthData { get; set; }
 
         [Required]
         [Column("password")]

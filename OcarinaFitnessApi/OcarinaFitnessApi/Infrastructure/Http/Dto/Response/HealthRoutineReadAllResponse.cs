@@ -8,6 +8,10 @@
 
         public double TotalCaloriesBurned { get; set; }
 
+        public double minimumDailyCaloriesToBurn { get; set; }
+
+        public bool minimumAchieved { get; set; }
+
         public Guid UserId { get; set; }
     }
 }
