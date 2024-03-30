@@ -24,7 +24,7 @@ namespace OcarinaFitnessApi.Infrastructure.Http.Controller
         }
 
         [HttpPost("{userId}")]
-        public async Task<IActionResult> Save(Guid userId, [FromBody] ExerciseCreateRequest exerciseCreateRequest)
+        public async Task<IActionResult> Save(string userId, [FromBody] ExerciseCreateRequest exerciseCreateRequest)
         {
             Exercise exercise = _mapper.Map<Exercise>(exerciseCreateRequest);
             Exercise createdExercise = await _create.execute(userId, exercise);

@@ -15,7 +15,7 @@ namespace OcarinaFitnessApi.UseCase.HealthRoutine
             _updateUser = updateUser;
         }
 
-        public async Task execute(Guid userId)
+        public async Task execute(string userId)
         {
 
             IEnumerable<Domain.Model.HealthRoutine> healthRoutines = await _find.executeAll();

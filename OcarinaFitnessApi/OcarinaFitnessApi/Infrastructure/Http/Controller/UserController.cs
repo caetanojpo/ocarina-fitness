@@ -35,7 +35,7 @@ namespace OcarinaFitnessApi.Infrastructure.Http.Controller
         }
 
         [HttpGet("{id}")]
-        public async Task<IActionResult> FindById(Guid id)
+        public async Task<IActionResult> FindById(string id)
         {
             User user = await _find.executeById(id);
             UserReadResponse userReadResponse = _mapper.Map<UserReadResponse>(user);

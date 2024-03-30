@@ -33,14 +33,14 @@ namespace OcarinaFitnessApi.UseCase.HealthRoutine
             return healthRoutine;
         }
 
-        public async Task<Domain.Model.HealthRoutine?> executeByUserId(Guid userId)
+        public async Task<Domain.Model.HealthRoutine?> executeByUserId(string userId)
         {
             var healthRoutine = await _repository.FindHealthRoutineByUserId(userId);
 
             return healthRoutine;
         }
 
-        public async Task<Domain.Model.HealthRoutine?> executeByExercise(Guid userId, DateTime exerciseRegister)
+        public async Task<Domain.Model.HealthRoutine?> executeByExercise(string userId, DateTime exerciseRegister)
         {
             var healthRoutine = await _repository.FindHealthRoutineByUserId(userId);
 

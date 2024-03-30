@@ -25,7 +25,7 @@ namespace OcarinaFitnessApi.UseCase.Exercise
             _updateHealthRoutine = updateHealthRoutine;
         }
 
-        public async Task<Domain.Model.Exercise> execute(Guid userId, Domain.Model.Exercise exercise)
+        public async Task<Domain.Model.Exercise> execute(string userId, Domain.Model.Exercise exercise)
         {
             await _findUser.executeById(userId);
 

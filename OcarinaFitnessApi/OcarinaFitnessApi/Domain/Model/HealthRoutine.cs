@@ -6,7 +6,7 @@
         public double TotalCaloriesBurned { get; set; }
         public double MinimumDailyCaloriesToBurn { get; set; }
         public bool MinimumAchieved { get; set; }
-        public Guid UserId { get; set; }
+        public string UserId { get; set; }
         public User User { get; set; }
         public IEnumerable<Exercise> Exercises { get; set; }
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
@@ -17,7 +17,7 @@
             Exercises = new List<Exercise>(); 
         }
 
-        public HealthRoutine( double totalCaloriesBurned, Guid userId, double minimumCalories = 300)
+        public HealthRoutine( double totalCaloriesBurned, string userId, double minimumCalories = 300)
         {
             TotalCaloriesBurned = totalCaloriesBurned;
             MinimumAchieved = totalCaloriesBurned > minimumCalories ? true : false;

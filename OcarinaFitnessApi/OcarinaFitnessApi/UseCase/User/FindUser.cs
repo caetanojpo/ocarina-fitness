@@ -13,7 +13,7 @@ namespace OcarinaFitnessApi.UseCase.User
             _repository = repository;
         }
 
-        public async Task<Domain.Model.User?> executeById(Guid id)
+        public async Task<Domain.Model.User?> executeById(string id)
         {
             var user = await _repository.FindUserById(id);
 

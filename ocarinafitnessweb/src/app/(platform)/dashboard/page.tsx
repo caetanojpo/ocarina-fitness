@@ -7,6 +7,10 @@ import FitnessRoutineTable from "@/components/table/FitnessRoutineTable";
 import React from "react";
 
 export default function page() {
+
+  const userData = 
+
+
   const fitnessRoutine = {
     th: ["Exercise", "Calories", "Date"],
     data: [

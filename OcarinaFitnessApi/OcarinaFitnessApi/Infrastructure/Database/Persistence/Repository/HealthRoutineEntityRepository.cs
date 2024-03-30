@@ -27,7 +27,7 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Persistence.Repository
             return _mapper.Map<List<HealthRoutine>>(healthRoutineEntities);
         }
 
-        public async Task<HealthRoutine?> FindHealthRoutineByExercise(Guid userId, DateTime exerciseRegister)
+        public async Task<HealthRoutine?> FindHealthRoutineByExercise(string userId, DateTime exerciseRegister)
         {
             HealthRoutineEntity? healthRoutineEntity = await _context.HealthRoutineEntities.Where(hr => hr.UserId == userId)
                 .FirstOrDefaultAsync(hr => hr.CreatedAt.Date == exerciseRegister.Date);
@@ -40,7 +40,7 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Persistence.Repository
             return _mapper.Map<HealthRoutine>(healthRoutineEntity);
         }
 
-        public async Task<HealthRoutine?> FindHealthRoutineByUserId(Guid userId)
+        public async Task<HealthRoutine?> FindHealthRoutineByUserId(string userId)
         {
             HealthRoutineEntity? healthRoutineEntity = await _context.HealthRoutineEntities
                 .FirstOrDefaultAsync(healthRoutine => healthRoutine.UserId == userId);

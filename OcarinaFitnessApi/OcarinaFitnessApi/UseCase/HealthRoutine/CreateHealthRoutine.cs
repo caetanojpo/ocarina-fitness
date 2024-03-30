@@ -16,7 +16,7 @@ namespace OcarinaFitnessApi.UseCase.HealthRoutine
             _validateConsecutiveDays = validateConsecutiveDays;
         }
 
-        public async Task<Domain.Model.HealthRoutine> execute(Guid userId, Domain.Model.Exercise exercise)
+        public async Task<Domain.Model.HealthRoutine> execute(string userId, Domain.Model.Exercise exercise)
         {
             var healthRoutine = new Domain.Model.HealthRoutine(exercise.Calories, userId);
 

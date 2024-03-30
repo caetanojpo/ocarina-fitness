@@ -6,8 +6,55 @@ import LoginInput from "@/components/interactive/forms/LoginInput";
 import Button from "@/components/interactive/buttons/Button";
 import Link from "next/link";
 import { Icon } from "@iconify/react/dist/iconify.js";
+import { useRouter } from "next/navigation";
+import { useState } from "react";
 
 export default function Home() {
+  const router = useRouter();
+  const [loginIn, setLoginIn] = useState(false);
+  const [reqState, setReqState] = useState(true);
+
+  const [formData, setFormData] = useState({
+    username: "",
+    password: "",
+  });
+
+  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const { name, value } = e.target;
+    setFormData((prevData) => ({
+      ...prevData,
+      [name]: value,
+    }));
+  };
+
+  const submitLogin = async (event: React.FormEvent) => {
+    try {
+      event.preventDefault();
+      setLoginIn(true);
+      const authResponse = await fetch(`/api/login`, {
+        method: "POST",
+        body: JSON.stringify(formData),
+      });
+
+      const authorized = await authResponse.json();
+
+      // setUserInfo(authorized);
+      router.push("/dashboard");
+    } catch (error) {
+      console.log(error);
+      setReqState(false);
+      setTimeout(() => {
+        setReqState(true);
+        setLoginIn(false);
+      }, 3000);
+    }
+
+    setFormData({
+      username: "",
+      password: "",
+    });
+  };
+
   return (
     <>
       <main className="h-screen w-screen flex">
@@ -26,18 +73,18 @@ export default function Home() {
             <h3 className="text-[1.8rem] my-14 font-light">
               Enter your credentials
             </h3>
-            <form method="#">
+            <form method="#" onSubmit={submitLogin}>
               <div className="w-full gap-2 flex flex-col lg:gap-3 mb-10 lg:mb-16">
                 <LoginInput
-                  name="email"
-                  label="E-Mail"
-                  propsType="email"
+                  name="username"
+                  label="Username"
+                  propsType="username"
                   isRequired
-                  placeholder="user@email.com"
+                  placeholder="username"
                   textColor="black"
                   icon="mdi:user"
-                  // value={formData.email}
-                  // onChange={handleInputChange}
+                  value={formData.username}
+                  onChange={handleInputChange}
                 />
                 <div className="mt-4" />
                 <LoginInput
@@ -48,8 +95,8 @@ export default function Home() {
                   placeholder="********"
                   textColor="black"
                   icon="mdi:password-outline"
-                  // value={formData.password}
-                  // onChange={handleInputChange}
+                  value={formData.password}
+                  onChange={handleInputChange}
                 />
               </div>
               <div className="w-full flex items-center justify-center ">

@@ -25,7 +25,7 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Entity
         public bool MinimumAchieved { get; set; } = false;
 
         [Column("user_id")]
-        public Guid UserId { get; set; }
+        public string UserId { get; set; }
         public UserEntity User { get; set; }
         public IEnumerable<ExerciseEntity> Exercises { get; set; }
 

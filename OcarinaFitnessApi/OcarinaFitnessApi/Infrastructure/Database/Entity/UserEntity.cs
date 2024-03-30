@@ -1,33 +1,26 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using Microsoft.AspNetCore.Identity;
+using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
 namespace OcarinaFitnessApi.Infrastructure.Database.Entity
 {
     [Table("users")]
-    public class UserEntity
+    public class UserEntity : IdentityUser
     {
+
         [Key]
-        [Required]
-        [Column("id")]
-        public Guid Id { get; set; }
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        public string Id { get; set; }
 
-        [Required]
-        [Column("name")]
-        public string Name { get; set; }
-
-        [Required]
-        [Column("email")]
-        public string Email { get; set; }
 
         [Required]
         [Column("consecutive_days")]
         public int ConsecutiveDays {  get; set; }
 
+
         public IEnumerable<HealthRoutineEntity> HealthData { get; set; }
 
-        [Required]
-        [Column("password")]
-        public string Password { get; set; }
+       
 
         [Column("created_at")]
         public DateTime CreatedAt { get; set; }
@@ -35,10 +28,8 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Entity
         [Column("updated_at")]
         public DateTime UpdatedAt { get; set; }
 
-        public UserEntity()
-        {
-            HealthData = new List<HealthRoutineEntity>();
-        }
+        public UserEntity(): base() { }
+
 
     }
 }

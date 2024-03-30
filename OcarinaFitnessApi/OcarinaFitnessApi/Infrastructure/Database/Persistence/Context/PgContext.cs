@@ -11,7 +11,6 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Persistence.Context
         {
         }
 
-        public DbSet<UserEntity> UserEntities { get; set; }
         public DbSet<HealthRoutineEntity> HealthRoutineEntities { get; set; }
         public DbSet<ExerciseEntity> ExerciseEntities { get; set; }
 

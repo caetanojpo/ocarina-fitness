@@ -1,5 +1,6 @@
 ﻿using OcarinaFitnessApi.Domain.Exception;
 using OcarinaFitnessApi.Domain.Repository;
+using OcarinaFitnessApi.Infrastructure.Database.Entity;
 
 namespace OcarinaFitnessApi.UseCase.User
 {
@@ -25,7 +26,13 @@ namespace OcarinaFitnessApi.UseCase.User
 
 
 
-            return await _repository.SaveUser(user);
+            bool success = await _repository.SaveUser(user);
+            if(success)
+            {
+                Domain.Model.User createdUser = await _repository.FindUserByUsername(user.UserName);
+                return createdUser;
+            }
+            throw new BadRequestException("Something went wrong, please try again later");
         }
     }
 }

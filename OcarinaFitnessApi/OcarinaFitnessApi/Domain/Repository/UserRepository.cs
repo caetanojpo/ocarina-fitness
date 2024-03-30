@@ -4,11 +4,14 @@ namespace OcarinaFitnessApi.Domain.Repository
 {
     public interface UserRepository
     {
-        Task<User?> FindUserById(Guid id);
+        Task<User?> FindUserById(string id);
         Task<User?> FindUserByEmail(string email);
+        Task<User?> FindUserByUsername(string username);
         Task<IEnumerable<User>> FindAll();
-        Task<User> SaveUser(User user);
+        Task<bool> SaveUser(User user);
         Task UpdateUser(User user);
         Task RemoveUser(User user);
+
+        Task<bool> Login(string username, string password);
     }
 }
