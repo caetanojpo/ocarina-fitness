@@ -12,8 +12,8 @@ using OcarinaFitnessApi.Infrastructure.Database.Persistence.Context;
 namespace OcarinaFitnessApi.Migrations
 {
     [DbContext(typeof(UserIdentityContext))]
-    [Migration("20240330060140_CreateTableUser")]
-    partial class CreateTableUser
+    [Migration("20240330142831_CreateTables")]
+    partial class CreateTables
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)

@@ -1,5 +1,4 @@
-﻿using OcarinaFitnessApi.Domain.Model;
-using System.ComponentModel.DataAnnotations.Schema;
+﻿using System.ComponentModel.DataAnnotations.Schema;
 using System.ComponentModel.DataAnnotations;
 
 namespace OcarinaFitnessApi.Infrastructure.Database.Entity

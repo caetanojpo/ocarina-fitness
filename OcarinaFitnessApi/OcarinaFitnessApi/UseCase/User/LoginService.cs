@@ -2,6 +2,7 @@
 using OcarinaFitnessApi.Domain.Exception;
 using OcarinaFitnessApi.Domain.Repository;
 using OcarinaFitnessApi.Infrastructure.Database.Entity;
+using OcarinaFitnessApi.Infrastructure.Http.Dto.Response;
 
 namespace OcarinaFitnessApi.UseCase.User
 {
@@ -20,7 +21,7 @@ namespace OcarinaFitnessApi.UseCase.User
             _mapper = mapper;
         }
 
-        public async Task<string> execute(string username, string password)
+        public async Task<Dictionary<string, object>> execute(string username, string password)
         {
             bool result = await _repository.Login(username, password);
             if (!result) {
@@ -30,10 +31,19 @@ namespace OcarinaFitnessApi.UseCase.User
             Domain.Model.User user = await _repository.FindUserByUsername(username);
 
             UserEntity entity = _mapper.Map<UserEntity>(user);
-            return _token.GenerateToken(entity);
+
+            var token = _token.GenerateToken(entity);
+
+            UserReadResponse readUser = _mapper.Map<UserReadResponse>(user);
+
+            var response = new Dictionary<string, object>();
+            
+            response.Add("token", token);
+            response.Add("user", readUser);
+            return response;
 
 
-         
+
         }
     }
 }

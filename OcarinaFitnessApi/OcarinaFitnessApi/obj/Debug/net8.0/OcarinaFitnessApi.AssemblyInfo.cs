@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OcarinaFitnessApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a7dd1080bdfb65a5271b471d6bb26d7115e3a6e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+848b53e3a39f43c91fe6bfc7ee043e452c4e1788")]
 [assembly: System.Reflection.AssemblyProductAttribute("OcarinaFitnessApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OcarinaFitnessApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

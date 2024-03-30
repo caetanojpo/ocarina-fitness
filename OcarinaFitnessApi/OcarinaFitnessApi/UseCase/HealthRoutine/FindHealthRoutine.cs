@@ -37,6 +37,17 @@ namespace OcarinaFitnessApi.UseCase.HealthRoutine
         {
             var healthRoutine = await _repository.FindHealthRoutineByUserId(userId);
 
+            if (healthRoutine == null)
+            {
+                throw new ObjectNotFoundException("Health Routine", userId);
+            }
+
+            IEnumerable<Domain.Model.Exercise> exercises = await _findExercise.executeByHealthRoutineId(healthRoutine.Id);
+
+            exercises.ToList().ForEach(x => x.CreatedAt = x.CreatedAt.ToLocalTime());
+
+            healthRoutine.Exercises = exercises;
+
             return healthRoutine;
         }
 

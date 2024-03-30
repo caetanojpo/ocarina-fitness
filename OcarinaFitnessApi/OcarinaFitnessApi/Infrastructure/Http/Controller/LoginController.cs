@@ -23,9 +23,8 @@ namespace OcarinaFitnessApi.Infrastructure.Http.Controller
         [HttpPost]
         public async Task<IActionResult> login(LoginDataRequest request)
         {
-           var token = await _login.execute(request.Username, request.Password);
-            var response = new Dictionary<string, object>();
-            response.Add("token", token);
+           var response = await _login.execute(request.Username, request.Password);
+
             return Ok(response);
         }
     }

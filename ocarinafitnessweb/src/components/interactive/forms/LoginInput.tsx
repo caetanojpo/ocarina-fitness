@@ -1,7 +1,7 @@
 "use client";
 
 import { Icon } from "@iconify/react/dist/iconify.js";
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 
 type LoginInputProps = {
   label?: string;
@@ -13,7 +13,7 @@ type LoginInputProps = {
   textColor?: string;
   state?: boolean;
   error?: boolean;
-  icon:string,
+  icon: string;
   onChange?: (e: React.ChangeEvent<HTMLInputElement>) => void;
 };
 
@@ -48,11 +48,11 @@ export default function LoginInput({
         className={`flex w-full bg-transparent py-1 items-center rounded-[2px] lg:py-2 text-black border-b-2 border-solid border-primary`}
       >
         <Icon
-            className="text-primary-0 text-[2rem] lg:text-[2.4rem] cursor-pointer mr-4"
-            icon={icon}
-            color={"#79031D"}
-            onClick={changeViewPass}
-          />
+          className="text-primary-0 text-[2rem] lg:text-[2.4rem] cursor-pointer mr-4"
+          icon={icon}
+          color={"#79031D"}
+          onClick={changeViewPass}
+        />
         <input
           name={name}
           type={type}

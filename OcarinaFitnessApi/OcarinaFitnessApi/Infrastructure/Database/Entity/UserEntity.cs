@@ -4,7 +4,6 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace OcarinaFitnessApi.Infrastructure.Database.Entity
 {
-    [Table("users")]
     public class UserEntity : IdentityUser
     {
 
@@ -21,7 +20,6 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Entity
         public IEnumerable<HealthRoutineEntity> HealthData { get; set; }
 
        
-
         [Column("created_at")]
         public DateTime CreatedAt { get; set; }
 

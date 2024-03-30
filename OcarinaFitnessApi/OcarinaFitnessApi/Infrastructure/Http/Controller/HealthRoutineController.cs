@@ -34,6 +34,14 @@ namespace OcarinaFitnessApi.Infrastructure.Http.Controller
             return Ok(healthRoutineReadResponse);
         }
 
+        [HttpGet("user/{userId}")]
+        public async Task<IActionResult> FindByUserId(string userId)
+        {
+            HealthRoutine healthRoutine = await _find.executeByUserId(userId);
+            HealthRoutineReadResponse healthRoutineReadResponse = _mapper.Map<HealthRoutineReadResponse>(healthRoutine);
+            return Ok(healthRoutineReadResponse);
+        }
+
         [HttpGet]
         public async Task<IEnumerable<HealthRoutineReadAllResponse>> FindAll()
         {

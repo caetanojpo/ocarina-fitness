@@ -11,8 +11,6 @@ import { useState } from "react";
 
 export default function Home() {
   const router = useRouter();
-  const [loginIn, setLoginIn] = useState(false);
-  const [reqState, setReqState] = useState(true);
 
   const [formData, setFormData] = useState({
     username: "",
@@ -30,7 +28,6 @@ export default function Home() {
   const submitLogin = async (event: React.FormEvent) => {
     try {
       event.preventDefault();
-      setLoginIn(true);
       const authResponse = await fetch(`/api/login`, {
         method: "POST",
         body: JSON.stringify(formData),
@@ -38,15 +35,9 @@ export default function Home() {
 
       const authorized = await authResponse.json();
 
-      // setUserInfo(authorized);
       router.push("/dashboard");
     } catch (error) {
       console.log(error);
-      setReqState(false);
-      setTimeout(() => {
-        setReqState(true);
-        setLoginIn(false);
-      }, 3000);
     }
 
     setFormData({

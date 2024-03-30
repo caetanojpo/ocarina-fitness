@@ -12,9 +12,6 @@ export async function POST(request: Request): Promise<NextResponse> {
     password: password,
   };
 
-  console.log(process.env.URL)
-  console.log(body)
-
   try {
     const loginRequest = await fetch(`${process.env.URL}/login`, {
       body: JSON.stringify(body),
@@ -22,20 +19,24 @@ export async function POST(request: Request): Promise<NextResponse> {
       headers: {
         "Content-Type": "application/json",
       },
+      cache: "no-store",
     });
     const createResponse = await loginRequest.json();
-    console.log(createResponse)
-    
 
     const cookieStore = cookies();
     const maxAge = 3 * 24 * 60 * 60;
-    console.log(createResponse.token)
+
     const loginData = createResponse;
     await cookieStore.set("Authorization", loginData.token, {
       secure: true,
       maxAge: maxAge,
     });
     const token = cookieStore.get("Authorization");
+
+    await cookieStore.set("user", JSON.stringify(loginData.user), {
+      secure: true,
+      maxAge: maxAge,
+    });
 
     return await NextResponse.json(loginData, {
       headers: {

@@ -1,4 +1,5 @@
 export type TableType = {
-    th: string[];
-    data: any[];
-  };
+  th: string[];
+  data: any[];
+  user?: string;
+};

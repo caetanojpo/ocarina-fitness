@@ -55,12 +55,17 @@ namespace OcarinaFitnessApi.Infrastructure.Database.Persistence.Repository
 
         }
 
-        public async Task UpdateUser(User user)
+        public async Task<bool> UpdateUser(User user)
         {
             UserEntity entity = await _userManager.FindByIdAsync(user.Id);
             _mapper.Map(user, entity);
-            _mapper.Map<UserEntity>(user);
-            await _userManager.UpdateAsync(entity);
+            var result = await _userManager.UpdateAsync(entity);
+
+            return result.Succeeded;
+            //UserEntity entity = await _userManager.FindByIdAsync(user.Id);
+            //_mapper.Map(user, entity);
+            //_mapper.Map<UserEntity>(user);
+            //await _userManager.UpdateAsync(entity);
         }
 
         public async Task RemoveUser(User user)

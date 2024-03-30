@@ -29,5 +29,12 @@ namespace OcarinaFitnessApi.UseCase.User
             await _repository.UpdateUser(user);
             return user;
         }
+
+        public async Task<Domain.Model.User> changeConsecutive(Domain.Model.User user, int newConsecutive)
+        {
+            user.ConsecutiveDays = newConsecutive;
+            await _repository.UpdateUser(user);
+            return user;
+        }
     }
 }

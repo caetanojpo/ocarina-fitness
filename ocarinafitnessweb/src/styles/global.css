@@ -128,20 +128,18 @@ table {
 }
 
 :root {
-  --primary: #79031D;
-  --support: #EDB518;
+  --primary: #79031d;
+  --support: #edb518;
   --dark: #000407;
-  --light: #F5F7F7;
+  --light: #f5f7f7;
   --success: #14ac51;
   --warning: #edad07;
   --danger: #de2121;
 }
 
-
 body {
   scrollbar-width: thin;
   scrollbar-color: transparent transparent;
-
 }
 
 ::-webkit-scrollbar {
@@ -154,7 +152,7 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background-color: var(--primary); 
+  background-color: var(--primary);
   border-radius: 3px;
 }
 

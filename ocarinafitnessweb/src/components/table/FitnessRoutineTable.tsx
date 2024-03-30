@@ -1,7 +1,6 @@
+"use client";
 import { TableType } from "@/common/types/TableType";
 import React from "react";
-
-
 
 export default function FitnessRoutineTable({ th, data }: TableType) {
   return (
@@ -18,15 +17,22 @@ export default function FitnessRoutineTable({ th, data }: TableType) {
         </thead>
         <tbody>
           {data.map((info, index) => (
-            <tr key={index} className="bg-white border-b dark:bg-gray-800 dark:border-gray-700 text-[1.2rem]">
+            <tr
+              key={index}
+              className="bg-white border-b dark:bg-gray-800 dark:border-gray-700 text-[1.2rem]"
+            >
               <th
                 scope="row"
                 className="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white"
               >
-               {info.name}
+                {info.name}
               </th>
-              <td className="px-6 py-4 border-l-[1px] border-solid border-lines">{info.calories}</td>
-              <td className="px-6 py-4 border-l-[1px] border-solid border-lines">{info.date}</td>
+              <td className="px-6 py-4 border-l-[1px] border-solid border-lines">
+                {info.calories}
+              </td>
+              <td className="px-6 py-4 border-l-[1px] border-solid border-lines">
+                {info.createdAt}
+              </td>
             </tr>
           ))}
         </tbody>

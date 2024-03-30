@@ -9,7 +9,7 @@ namespace OcarinaFitnessApi.Domain.Repository
         Task<User?> FindUserByUsername(string username);
         Task<IEnumerable<User>> FindAll();
         Task<bool> SaveUser(User user);
-        Task UpdateUser(User user);
+        Task<bool> UpdateUser(User user);
         Task RemoveUser(User user);
 
         Task<bool> Login(string username, string password);
