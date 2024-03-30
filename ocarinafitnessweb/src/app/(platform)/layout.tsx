@@ -16,7 +16,7 @@ export default function Layout({
         <div className="flex flex-col w-full h-full">
          <Navbar />
           <main
-            className={`relative z-0 w-full h-full bg-light lg:h-[90vh] min-h-[90vh] flex px-10 py-4 `}
+            className={`relative z-0 w-full h-full bg-light lg:h-[90vh] min-h-[90vh] flex px-20 py-4 `}
           >
             {children}
           </main>
