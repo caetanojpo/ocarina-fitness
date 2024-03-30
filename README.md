@@ -16,11 +16,15 @@
 
 ## Initializing for the first time
 
-### Back-end
+### Clone project
 ```bash
 # Clone the repository
 git clone https://github.com/Ocarina-Studio-Challenges/joao-caetano.git
+cd joao-caetano
+```
 
+### Back-end
+```bash
 # Access OcarinaFitnessApi folder
 cd OcarinaFitnessApi
 start OcarinaFitnessApi.sln
