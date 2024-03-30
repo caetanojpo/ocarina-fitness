@@ -32,6 +32,9 @@ start OcarinaFitnessApi.sln
 # Run Docker Container
 docker-compose up -d
 
+# Update database (Package Manager Console)
+Update-Database -Context UserIdentityContext
+
 # Run Back-end Project with http
 ```
 
