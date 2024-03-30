@@ -11,9 +11,9 @@ export default function Layout({
 }>) {
   return (
     <>
-      <section className="relative flex w-full h-full bg-light">
+      <section className="flex w-full h-full bg-light">
         <SideBar />
-        <div className="flex flex-col w-full h-full">
+        <div className="relative flex flex-col w-full h-full">
          <Navbar />
           <main
             className={`relative z-0 w-full h-full bg-light lg:h-[90vh] min-h-[90vh] flex px-20 py-4 `}

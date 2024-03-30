@@ -41,14 +41,14 @@ export default function LoginInput({
     <label
       className={`flex flex-col text-${
         !textColor ? "[#F5FCFF]" : textColor
-      } w-full gap-1 lg:text-[1.4rem]`}
+      } w-full gap-1 text-[1.6rem] `}
     >
       {label}
       <div
         className={`flex w-full bg-transparent py-1 items-center rounded-[2px] lg:py-2 text-black border-b-2 border-solid border-primary`}
       >
         <Icon
-            className="text-primary-0 text-[1.6rem] lg:text-[2.4rem] cursor-pointer mr-4"
+            className="text-primary-0 text-[2rem] lg:text-[2.4rem] cursor-pointer mr-4"
             icon={icon}
             color={"#79031D"}
             onClick={changeViewPass}
@@ -64,7 +64,7 @@ export default function LoginInput({
         />
         {originalType === "password" ? (
           <Icon
-            className="text-primary-0 text-[1.6rem] mr-2 lg:text-[2.4rem] cursor-pointer "
+            className="text-primary-0 text-[2rem] mr-2 lg:text-[2.4rem] cursor-pointer "
             icon={!showPass ? "mdi:show" : "mdi:hide"}
             color={"#79031D"}
             onClick={changeViewPass}

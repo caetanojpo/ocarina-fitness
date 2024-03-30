@@ -40,9 +40,9 @@ export default function page() {
   return (
     <>
       <main className="h-full w-full flex flex-col gap-10">
-        <section className="h-1/2 w-full flex gap-14 justify-between">
-          <div className="h-full w-1/4 min-w-[550px] flex flex-col gap-20">
-            <div className="h-full w-full flex gap-20">
+        <section className="h-full lg:h-1/2 w-full flex gap-14 justify-between flex-col lg:flex-row">
+          <div className="h-full w-full lg:-1/4 lg:min-w-[550px] flex flex-col gap-20">
+            <div className="h-full w-full flex gap-20 flex-col lg:flex-row">
               <InfoCards
                 bg="rgba(0, 255, 163, 0.2)"
                 icon="fluent-mdl2:calories"
@@ -58,7 +58,7 @@ export default function page() {
             </div>
             <DailyCard />
           </div>
-          <div className="w-3/4 h-full flex">
+          <div className="w-full lg:w-3/4 h-full flex">
             <Container>
               <div className="h-full w-full flex flex-col gap-8">
                 <h3 className="text-[1.8rem] font-bold">Fitness Routine</h3>
@@ -70,8 +70,8 @@ export default function page() {
             </Container>
           </div>
         </section>
-        <section className="h-1/2 w-full flex gap-6 justify-between">
-          <div className="w-1/2 h-full flex">
+        <section className="h-full lg:h-1/2 w-full flex gap-6 justify-between flex-col lg:flex-row">
+          <div className="w-full lg:w-1/2 h-full flex">
             <Container>
               <div className="h-full w-full flex flex-col gap-8">
                 <h3 className="text-[1.8rem] font-bold">
@@ -84,7 +84,7 @@ export default function page() {
               </div>
             </Container>
           </div>
-          <div className="w-1/2 h-full flex">
+          <div className="w-full lg:w-1/2 h-full flex">
             <Container>
               <div className="h-full w-full flex flex-col gap-8">
                 <h3 className="text-[1.8rem] font-bold">

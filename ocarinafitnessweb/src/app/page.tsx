@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <>
       <main className="h-screen w-screen flex">
-        <section className="h-full w-[35%] order-2 flex flex-col px-20">
+        <section className="h-full w-full lg:w-[35%] order-2 flex flex-col px-20">
           <div
             className={`relative w-full h-[60%] flex items-center justify-center`}
           >
@@ -58,7 +58,7 @@ export default function Home() {
             </form>
           </div>
         </section>
-        <section className="h-full w-[65%] order-1 flex bg-login bg-cover relative text-light">
+        <section className="h-full w-[65%] order-1 hidden lg:flex bg-login bg-cover relative text-light">
           <div className="absolute h-full w-full bg-primary z-10 opacity-[0.7]" />
           <div className="h-full w-full flex flex-col z-20 items-center p-16">
             <div className="h-2/4 w-1/2 flex flex-col items-center">
@@ -76,7 +76,7 @@ export default function Home() {
                 <div>
                   <Link href="/">
                     <div className="w-full h-full flex items-center gap-6">
-                      <Icon icon="mdi:instagram" className="text-[2rem]"/>
+                      <Icon icon="mdi:instagram" className="text-[2rem]" />
                       <span className="font-thin">@ocarinafitness</span>
                     </div>
                   </Link>
@@ -84,7 +84,7 @@ export default function Home() {
                 <div>
                   <Link href="/">
                     <div className="w-full h-full flex items-center gap-6">
-                      <Icon icon="mdi:linkedin" className="text-[2rem]"/>
+                      <Icon icon="mdi:linkedin" className="text-[2rem]" />
                       <span className="font-thin">/ocarinafitness</span>
                     </div>
                   </Link>

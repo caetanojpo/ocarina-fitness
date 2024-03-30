@@ -33,7 +33,7 @@ export default function SideBar() {
 
   return (
     <>
-    <aside className="h-screen w-[200px] border-r-[1px] border-solid border-lines flex flex-col  items-center ">
+    <aside className="h-screen w-[200px] border-r-[1px] border-solid border-lines hidden lg:flex flex-col  items-center ">
           <div
             className={`relative w-full h-[20%] flex items-center justify-center`}
           >
